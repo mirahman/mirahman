@@ -66,5 +66,5 @@ I actively manage a few prominent Facebook groups, namely - [phpXperts](https://
 <img alt="Mizan's Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mirahman&theme=radical&border=7F3FBF&background=0D1117" height="200px" width="39%"/>
 </p>
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=mirahman&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=solarized-light" />
+<img src="https://github-stats-extended.vercel.app/api?username=mirahman&show_icons=true&include_all_commits=true&theme=gruvbox_light" width=45% />
 </p>
