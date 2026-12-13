@@ -63,10 +63,8 @@ I actively manage a few prominent Facebook groups, namely - [phpXperts](https://
 ### My Activities
 <p>
 <img alt="Mizan's Github History" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mirahman&theme=radical&count_private=true" height="200px" width="60%"/>
-<img alt="Mizan's Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mirahman&theme=radical&border=7F3FBF&background=0D1117" height="200px" width="39%"/>
+<img alt="Mizan's Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mirahman&theme=radical&border=7F3FBF&background=0D1117" height="220px" width="39%"/>
 </p>
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=mirahman&show_icons=true&include_all_commits=true&theme=tokyonight"  width=80% />
-</p>
-
-<p> <img src="https://github-stats-extended.vercel.app/api/top-langs?username=mirahman&langs_count=4&theme=prussian" width="80%" />
+<img src="https://github-stats-extended.vercel.app/api?username=mirahman&show_icons=true&include_all_commits=true&theme=tokyonight"   height="200px" width=65% />
+&nbsp; <img src="https://github-stats-extended.vercel.app/api/top-langs?username=mirahman&langs_count=4&theme=prussian"  height="200px" width="30%" /> </p>
