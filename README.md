@@ -68,3 +68,5 @@ I actively manage a few prominent Facebook groups, namely - [phpXperts](https://
 <p>
 <img src="https://github-stats-extended.vercel.app/api?username=mirahman&show_icons=true&include_all_commits=true&theme=gruvbox_light" width=45% />
 </p>
+
+<p> <img src="https://github-stats-extended.vercel.app/api/top-langs?username=mirahman&langs_count=4&theme=prussian" width="45%" />
