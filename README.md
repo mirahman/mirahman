@@ -66,7 +66,6 @@ I actively manage a few prominent Facebook groups, namely - [phpXperts](https://
 <img alt="Mizan's Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mirahman&theme=radical&border=7F3FBF&background=0D1117" height="200px" width="39%"/>
 </p>
 <p>
-<img alt="Mizan's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=mirahman&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&count_private=true" height="220px" width="55%"/>
-<img alt="Mizan's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=mirahman&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="225px" width="44%"/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mirahman&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=solarized-light)](https://github-stats-extended.vercel.app/api?username=mirahman&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=solarized-light)
 </p>
 
